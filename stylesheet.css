@@ -1,0 +1,69 @@
+.calculator {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3px;
+    padding: 5px;
+    border-style: solid;
+    width: 30%;
+    background-color: black;
+    border-style: solid;
+    border-radius: 20px;
+}
+
+.calculator button {
+    color: white;
+    width: 55%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    transform: translateX(15px);
+    border: 2px black;
+    border-style: solid;
+    border-radius: 45px;
+    margin: 12%;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease; 
+}
+
+.calculator button.operator:hover {
+    background-color: rgb(255, 180, 40);
+    border: 2px rgb(255, 180, 40);
+}
+
+.calculator button.number:hover {
+    background-color: #4a4a4a;
+    border: 2px #4a4a4a;
+}
+
+.calculator button.extra:hover {
+    background-color: rgb(151, 151, 151);
+    border: 2px rgb(151, 151, 151);
+}
+
+.calculator h3.output { 
+    grid-column: 1 / -1;
+    color: white;
+    text-align: right;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    transform: translateX(50px);
+    font-size: 2rem;
+    width: 80%; 
+}
+
+.calculator button.operator {
+    text-align: center;
+    background-color: orange;
+    border: 2px orange;
+}
+
+.calculator button.number {
+    text-align: center;
+    background-color: #424242;
+    border: 2px #424242;
+}
+
+.calculator button.extra {
+    text-align: center;
+    background-color: grey;
+    border: 2px grey;
+}
